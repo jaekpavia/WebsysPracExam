@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+<h1>PIZZA by the SLICE</h1>
+</body>
+</html>
+
+<form action="#" method="post">
+    <label for="fullname">Name: </label> 
+    <input type="text" id="fullname" minlength="5" maxlength="60" name="Full name" required> <br>
+
+    <label for="email">Email: </label> 
+    <input type="email" id="email" name="Email" required> <br>
+
+    <label for="number">Phone Number: </label>
+    <input type="text" id="number" name="Number" pattern="[0-9]{7-11}" required> <br>
+
+    <label for="age">Age: </label> <br>
+    <input type="number" id="age" name="Full name" min="13" max="99" required> <br>
+
+<br><br>    
+
+    <label>Pizza Size:</label> <br>
+    <input type="radio" name="size" value="Small"> Small<br>
+    <input type="radio" name="size" value="Medium" checked> Medium <br>
+    <input type="radio" name="size" value="Large"> Large <br>
+    <input type="radio" name="size" value="Extra Large"> Extra Large <br>
+
+<br><br>
+
+    <label>Crust Type: </label> <br>
+    <select>
+       <option value="" selected disabled option >--Choose a crust--</option>
+       <option value="Thin"  >Thin</option> 
+       <option value="Thick"  >Thick</option>
+       <option value="Stuffed"  >Stuffed</option>
+       <option value="Gluten-Free"  >Gluten-Free</option>
+    </select>
+
+<br><br>
+
+ <label>Sauce: </label> <br>
+    <select>
+       <option value="" selected disabled option >--Choose a sauce--</option>
+ 
+    <optgroup label="Classic">
+       <option name="sauce" value="Tomato"  >Tomato</option> 
+       <option name="sauce" value="Garlic White"  >Garlic White</option>
+    </optgroup>
+
+    <optgroup label="Special"> 
+       <option name="sauce" value="Pesto"  >Pesto</option>
+       <option name="sauce" value="Barbecue"  >Barbecue</option>
+    </optgroup>
+    </select>
+<br><br>
+
+ <label>Toppings: </label> <br>
+<input type="checkbox" name="toppings" checked disabled value="cheese"> Cheese<br>
+<input type="checkbox" name="toppings" value="Pepperoni"> Pepperoni <br>
+<input type="checkbox" name="toppings" value="Mushrooms"> Mushrooms <br>
+<input type="checkbox" name="toppings" value="Onions"> Onions <br>
+<input type="checkbox" name="toppings" value="Bell Pepper"> Bell Pepper <br>
+<input type="checkbox" name="toppings" value="Olives"> Olives <br>
+<input type="checkbox" name="toppings" value="Bacon"> Bacon <br>
+<p title="Warning: Pineapple on pizza is controversial!" for="pineapple"> 
+<input type="checkbox" id="pineapple" name="toppings" value="Pineapple"> Pineapple <br>
+
+
+
+<br><br>
+<input type="submit" value="Place Order">
+<input type="reset" value="Start Over">
+
+</form>
